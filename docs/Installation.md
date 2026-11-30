@@ -11,7 +11,14 @@ This page explains the available Fluent Search builds and package types, and how
 Stable builds are the default release channel.
 
 - Download from the official website: https://fluentsearch.net (use the **Download** button)
-- Or install from the Microsoft Store: https://www.microsoft.com/en-us/p/fluent-search/9nk1hlwhnp8s
+- Install from the Microsoft Store: https://apps.microsoft.com/detail/9nk1hlwhnp8s
+- Or download the latest Stable directly from GitHub Releases:
+
+| Package | x64 | ARM64 |
+|---|---|---|
+| **Windows Installer** | [Download](https://github.com/adirh3/Fluent-Search/releases/latest/download/Fluent-Search-x64.exe) | [Download](https://github.com/adirh3/Fluent-Search/releases/latest/download/Fluent-Search-arm64.exe) |
+| **Windows Appx** | [Download](https://github.com/adirh3/Fluent-Search/releases/latest/download/FluentSearch-x64.appx) | [Download](https://github.com/adirh3/Fluent-Search/releases/latest/download/FluentSearch-arm64.appx) |
+| **Portable** | [Download](https://github.com/adirh3/Fluent-Search/releases/latest/download/fluent-search-portable-x64.zip) | [Download](https://github.com/adirh3/Fluent-Search/releases/latest/download/fluent-search-portable-arm64.zip) |
 
 ### Nightly (previously called Alpha)
 
@@ -21,15 +28,15 @@ Nightly builds are updated frequently and are more likely to contain bugs. Use N
 
 - Go to `Settings` > `System` > `Updates` > `Release feed` and select **Nightly**.
 
-#### Download Nightly directly (without switching from Stable)
+#### Download Nightly manually (without switching from Stable)
 
-These links are the same as in the repo README:
+On the [Nightly releases page](https://github.com/adirh3/Fluent-Search/releases?q=prerelease%3Atrue), open the newest pre-release and expand **Assets**. Choose the file for your package type and Windows architecture:
 
 | Package | x64 | ARM64 |
 |---|---|---|
-| **Windows Installer** | https://download.fluentsearch.net/fluent-search-daily/x64/Fluent-Search.exe | https://download.fluentsearch.net/fluent-search-daily/arm64/Fluent-Search.exe |
-| **Windows APPX** | https://download.fluentsearch.net/fluent-search-daily/x64/FluentSearch.appx | https://download.fluentsearch.net/fluent-search-daily/arm64/FluentSearch.appx |
-| **Portable** | https://download.fluentsearch.net/fluent-search-daily/x64/fluent-search-portable.zip | https://download.fluentsearch.net/fluent-search-daily/arm64/fluent-search-portable.zip |
+| **Windows Installer** | `Fluent-Search-x64.exe` | `Fluent-Search-arm64.exe` |
+| **Windows Appx** | `FluentSearch-x64.appx` | `FluentSearch-arm64.appx` |
+| **Portable** | `fluent-search-portable-x64.zip` | `fluent-search-portable-arm64.zip` |
 
 ---
 
@@ -63,7 +70,7 @@ Configure updates in **Settings → System → Updates**:
 
 | Setting | Default | Description |
 |---|---|---|
-| **Release feed** | Stable | Choose **Stable** (monthly) or **Nightly** (daily, may contain bugs) |
+| **Release feed** | Stable | Choose **Stable** or **Nightly** (more frequent pre-releases that may contain bugs) |
 | **Auto update** | Off | Download and install updates silently on startup — no dialogs or prompts |
 | **Check for updates** | — | Manually check for updates now |
 
