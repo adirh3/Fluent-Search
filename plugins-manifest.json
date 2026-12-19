@@ -418,5 +418,19 @@
     "IconUrl": null,
     "IconGlyph": "",
     "IconBase64": null
+  },
+  {
+    "PluginType": "Dotnet",
+    "Name": "Hyperglass",
+    "DisplayName": "Hyperglass",
+    "Description": "Adds a glass launcher and applies its preset once. Windows blur by default. Optional live refraction uses local screen sampling.",
+    "PublisherName": "VaradIjantkar",
+    "Version": "1.11.0.0",
+    "MinimumFluentSearchVersion": "1.5.0.9",
+    "URL": "https://github.com/VaradIjantkar/Hyperglass-for-Fluent-Search",
+    "DownloadURL": "https://github.com/VaradIjantkar/Hyperglass-for-Fluent-Search/releases/download/v1.11.0/Hyperglass-1.11-plugin.zip",
+    "IconUrl": null,
+    "IconGlyph": "",
+    "IconBase64": null
   }
 ]
